@@ -1,0 +1,5 @@
+# PyTorch is installed separately by setup.sh (CPU-only build).
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+matplotlib>=3.8

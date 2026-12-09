@@ -1,0 +1,17 @@
+# Raw downloads: client/build_data.py fetches them again in seconds
+data/raw/
+
+# Python and notebook leftovers
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environments and secrets: never commit a key
+.venv/
+.env
+
+# Operating system files
+.DS_Store
+
+# Evidence bundle from tools/snapshot.py: regenerate it, do not commit it
+snapshot.md

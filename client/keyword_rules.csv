@@ -1,0 +1,8 @@
+order,queue,pattern
+1,FRAUD,\bstolen\b|\bfraud|don'?t recogni[sz]e|not recogni[sz]e|didn'?t make|unauthori[sz]ed|\bhacked\b|lost my (card|phone)|compromised
+2,CASH,\batm\b|\bcash\b|withdraw
+3,TOPUPS,top[ -]?up|topping
+4,TRANSFERS,transfer|beneficiary|sent money|send money|receiv
+5,CHARGES,\bfees?\b|charged?\b|exchange rate|refund|twice
+6,ACCOUNT,verif|identity|passcode|close my account|personal details|\baddress\b
+7,CARDS,\bcard\b|\bpin\b|contactless|apple pay|google pay|virtual|visa|mastercard

@@ -1,0 +1,13 @@
+clinc_intent,queue
+freeze_account,FRAUD
+report_fraud,FRAUD
+report_lost_card,FRAUD
+card_declined,CARDS
+damaged_card,CARDS
+expiration_date,CARDS
+new_card,CARDS
+pin_change,CARDS
+replacement_card_duration,CARDS
+international_fees,CHARGES
+transfer,TRANSFERS
+account_blocked,ACCOUNT
