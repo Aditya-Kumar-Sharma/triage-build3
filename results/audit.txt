@@ -1,0 +1,74 @@
+DATA AUDIT NUMBERS (written by src/data.py audit; seed 42)
+
+## 2. Counts and balance
+intents: 77; messages per intent min 35 median 127 max 187
+smallest five:
+intent
+lost_or_stolen_card         82
+card_swallowed              61
+card_acceptance             59
+virtual_card_not_working    41
+contactless_not_working     35
+largest five:
+intent
+card_payment_fee_charged                            187
+direct_debit_payment_not_recognised                 182
+balance_not_updated_after_cheque_or_cash_deposit    181
+wrong_amount_of_cash_received                       180
+cash_withdrawal_charge                              177
+training messages per queue:
+queue
+CHARGES      2560
+CARDS        2390
+TRANSFERS    1409
+TOPUPS       1188
+ACCOUNT      1013
+FRAUD         799
+CASH          644
+queue mix, training vs frozen test (shares):
+              train_share  frozen_share
+queue                                  
+ACCOUNT             0.101         0.107
+CARDS               0.239         0.249
+CASH                0.064         0.059
+CHARGES             0.256         0.201
+FRAUD               0.080         0.071
+OUT_OF_SCOPE          NaN         0.089
+TOPUPS              0.119         0.107
+TRANSFERS           0.141         0.118
+
+## 3. Message length (words)
+shortest 2, median 10.0, 95th pct 29.0, longest 79
+five shortest:
+Cancel Transaction
+passcode retrieval
+Lost password
+pending transaction?
+Transfer declined.
+five longest (first 150 chars):
+Hearing back from us regarding your important verification results may take 10 minutes to one hour time.  If verification results do fail, double-chec
+Hi! I'm a university student studying abroad and I noticed that when I was trying to cross-reference my budget for this month that there were extra fe
+Hearing about your verification results from us may take anywhere from 10 minutes to approximately one hour.  If this verification has in fact, failed
+You will hear back from us about your verification results in 10 minutes to a one hour timeframe.  If these verification results do fail, please doubl
+It can take between 10 minutes to an hour before you hear back from us about the verification result.  Please try again if your verification fails.  M
+
+## 4. Repeats and conflicts
+normalisation rule: accept.norm = lower-case, non [a-z0-9] -> space, collapse spaces
+repeated texts after normalising (extra copies): 31
+texts with two or more intents: 1
+texts that would land in two or more QUEUES: 0
+
+## 5. Overlaps
+frozen_test.csv: 26 of 3380 texts also appear in raw training
+field_a.csv: 0 of 360 texts also appear in raw training
+split: train 7997, val 2104 (100 out of scope)
+val queue counts:
+queue
+CHARGES         512
+CARDS           478
+TRANSFERS       281
+TOPUPS          240
+ACCOUNT         204
+FRAUD           160
+CASH            129
+OUT_OF_SCOPE    100
