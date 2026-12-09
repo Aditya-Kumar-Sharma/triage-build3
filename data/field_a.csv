@@ -1,0 +1,361 @@
+id,text,queue,intent,source
+A001,can you please provide me with assistance in moving money from one account to another,TRANSFERS,transfer,clinc150_test
+A002,i would like help moving money between accounts,TRANSFERS,transfer,clinc150_test
+A003,can you assist me in moving money from one account to another,TRANSFERS,transfer,clinc150_test
+A004,i would like help moving money from one account to another,TRANSFERS,transfer,clinc150_test
+A005,i would like assistance moving money from one account to another,TRANSFERS,transfer,clinc150_test
+A006,can i move some money around,TRANSFERS,transfer,clinc150_test
+A007,can i make a transfer between my accounts,TRANSFERS,transfer,clinc150_test
+A008,i need to make a transfer of my money,TRANSFERS,transfer,clinc150_test
+A009,can i move some money between my two accounts,TRANSFERS,transfer,clinc150_test
+A010,i would like to distribute some money between my accounts,TRANSFERS,transfer,clinc150_test
+A011,i would like to transfer $100 from my checking to saving account,TRANSFERS,transfer,clinc150_test
+A012,help me transfer $100 from my checking to saving account,TRANSFERS,transfer,clinc150_test
+A013,transfer $100 from my checking to saving account,TRANSFERS,transfer,clinc150_test
+A014,can you please help me move $100 from my checking to saving account,TRANSFERS,transfer,clinc150_test
+A015,please move $100 from my checking to saving account,TRANSFERS,transfer,clinc150_test
+A016,"transfer seventeen dollars from rbs to woodforest account, please",TRANSFERS,transfer,clinc150_test
+A017,"send twelve dollars between cabelas and bank of london accounts, please",TRANSFERS,transfer,clinc150_test
+A018,"transfer ninety dollars between glacier checking and farmers accounts, please",TRANSFERS,transfer,clinc150_test
+A019,transfer seventy dollars between national and citizens accounts,TRANSFERS,transfer,clinc150_test
+A020,transfer four and sixty seven dollars from bank of oklahoma checking to security bank account,TRANSFERS,transfer,clinc150_test
+A021,how much money can i transfer today,TRANSFERS,transfer,clinc150_test
+A022,add funds to the retirement account from the pnc account only,TRANSFERS,transfer,clinc150_test
+A023,would you move 100 dollars from the checking and put it into savings,TRANSFERS,transfer,clinc150_test
+A024,repeat what the weather will be like,TRANSFERS,transfer,clinc150_test
+A025,i would like to put 100 dollars from the checking into the savings account now,TRANSFERS,transfer,clinc150_test
+A026,please transfer $5000 to money market from checking account,TRANSFERS,transfer,clinc150_test
+A027,i need $360 transfered from savings to checking account,TRANSFERS,transfer,clinc150_test
+A028,make an immediate transfer of ten thousand from money market to checking,TRANSFERS,transfer,clinc150_test
+A029,i'd like to transfer $400 from household to savings account,TRANSFERS,transfer,clinc150_test
+A030,transer $800 from my checking to savings account,TRANSFERS,transfer,clinc150_test
+A031,how long does it take for a credit card to be reissued and mailed to me,CARDS,replacement_card_duration,clinc150_test
+A032,can credit card companies expedite delivery of reissued credit cards,CARDS,replacement_card_duration,clinc150_test
+A033,can you call the help desk line for my credit card company,CARDS,replacement_card_duration,clinc150_test
+A034,how can i request a new credit card,CARDS,replacement_card_duration,clinc150_test
+A035,what's the phone number for my credit card company,CARDS,replacement_card_duration,clinc150_test
+A036,i recently lost my credit card and need to know how long it takes to get a new one mailed to me,CARDS,replacement_card_duration,clinc150_test
+A037,i need to know the time it takes to get a new credit card sent to someone who lost theirs,CARDS,replacement_card_duration,clinc150_test
+A038,i lost my credit card recently  how long does take to get a new one in the mail,CARDS,replacement_card_duration,clinc150_test
+A039,what is amount of time it takes to get a new credit card i lost mine recently,CARDS,replacement_card_duration,clinc150_test
+A040,what is the time frame for sending a customer who lost their credit card a new one,CARDS,replacement_card_duration,clinc150_test
+A041,will i get getting my new card anytime soon,CARDS,replacement_card_duration,clinc150_test
+A042,what is the shipping status of my replacement card,CARDS,replacement_card_duration,clinc150_test
+A043,how long until i get my replacement card,CARDS,replacement_card_duration,clinc150_test
+A044,when is my new card expected to arrive,CARDS,replacement_card_duration,clinc150_test
+A045,is my replacement card due to arrive in the mail today,CARDS,replacement_card_duration,clinc150_test
+A046,how long before my new card is mailed to me,CARDS,replacement_card_duration,clinc150_test
+A047,what is the shipping time for my card,CARDS,replacement_card_duration,clinc150_test
+A048,how much time before my new card is mailed to me,CARDS,replacement_card_duration,clinc150_test
+A049,how long does it take to get a new credit card,CARDS,replacement_card_duration,clinc150_test
+A050,time to order and receive a new credit card,CARDS,replacement_card_duration,clinc150_test
+A051,when will i received a replacement card,CARDS,replacement_card_duration,clinc150_test
+A052,time to replace my credit card,CARDS,replacement_card_duration,clinc150_test
+A053,how long before the replacement card is mailed to me,CARDS,replacement_card_duration,clinc150_test
+A054,how much longer before the card is mailed to me,CARDS,replacement_card_duration,clinc150_test
+A055,how long will it takes to get a new credit card,CARDS,replacement_card_duration,clinc150_test
+A056,what is the shipping wait for my card,CARDS,replacement_card_duration,clinc150_test
+A057,when will the replaecment card arrive,CARDS,replacement_card_duration,clinc150_test
+A058,let me know the wait on a replacement credit card,CARDS,replacement_card_duration,clinc150_test
+A059,let me know when the replacement card will arrive,CARDS,replacement_card_duration,clinc150_test
+A060,how soon can i expect a replacement card for my lost card to arrive,CARDS,replacement_card_duration,clinc150_test
+A061,can you freeze my bank account,FRAUD,freeze_account,clinc150_test
+A062,i want to freeze my bank account,FRAUD,freeze_account,clinc150_test
+A063,i want my account locked out,FRAUD,freeze_account,clinc150_test
+A064,stop all access to my account,FRAUD,freeze_account,clinc150_test
+A065,i need my account frozen!,FRAUD,freeze_account,clinc150_test
+A066,i need to lock my account right now!,FRAUD,freeze_account,clinc150_test
+A067,please force my account to freeze,FRAUD,freeze_account,clinc150_test
+A068,please stop my account,FRAUD,freeze_account,clinc150_test
+A069,please allow my account to freeze,FRAUD,freeze_account,clinc150_test
+A070,please put my account on hold,FRAUD,freeze_account,clinc150_test
+A071,freeze my account at the bank immediately,FRAUD,freeze_account,clinc150_test
+A072,would you be able to freeze my bank account,FRAUD,freeze_account,clinc150_test
+A073,my account at the bank needs to be frozen,FRAUD,freeze_account,clinc150_test
+A074,please block my discover account immediately,FRAUD,freeze_account,clinc150_test
+A075,please put a block on my citi account immediately,FRAUD,freeze_account,clinc150_test
+A076,block my american saving bank for now,FRAUD,freeze_account,clinc150_test
+A077,block my bank of america immdediately,FRAUD,freeze_account,clinc150_test
+A078,put a block on bank of amerian immediately,FRAUD,freeze_account,clinc150_test
+A079,my account needs to be frozen,FRAUD,freeze_account,clinc150_test
+A080,freeze my account for me,FRAUD,freeze_account,clinc150_test
+A081,put a freeze on my account,FRAUD,freeze_account,clinc150_test
+A082,could you please put a stop on my bank account,FRAUD,freeze_account,clinc150_test
+A083,i need to put a stop on my bank account,FRAUD,freeze_account,clinc150_test
+A084,are you able to put a stop on my bank account,FRAUD,freeze_account,clinc150_test
+A085,please put a stop on my bank account,FRAUD,freeze_account,clinc150_test
+A086,i am hoping you can put a stop on my bank account,FRAUD,freeze_account,clinc150_test
+A087,please put a freeze on my banking account,FRAUD,freeze_account,clinc150_test
+A088,i need my bank account frozen,FRAUD,freeze_account,clinc150_test
+A089,how do i freeze my bank account,FRAUD,freeze_account,clinc150_test
+A090,would you freeze my bank account,FRAUD,freeze_account,clinc150_test
+A091,i would like to get a new credt card,CARDS,new_card,clinc150_test
+A092,i would love to get a new credit card,CARDS,new_card,clinc150_test
+A093,do you have any information on how to open a new credit card,CARDS,new_card,clinc150_test
+A094,tell me how to apply for a new credit card,CARDS,new_card,clinc150_test
+A095,tell me how to apply for a credit card,CARDS,new_card,clinc150_test
+A096,i want to know how to go about getting a new credit card,CARDS,new_card,clinc150_test
+A097,please tell me how to get a new credit card,CARDS,new_card,clinc150_test
+A098,am i eligible for a new credit card,CARDS,new_card,clinc150_test
+A099,i need to get a new credit card application,CARDS,new_card,clinc150_test
+A100,what's the best way to get a mastercard,CARDS,new_card,clinc150_test
+A101,is this where i apply for a new credit card,CARDS,new_card,clinc150_test
+A102,how do i apply do get myself a visa,CARDS,new_card,clinc150_test
+A103,can you complete an application for a new credit card for me,CARDS,new_card,clinc150_test
+A104,i need to get a mastercard somehow,CARDS,new_card,clinc150_test
+A105,how can i get a visa card,CARDS,new_card,clinc150_test
+A106,can i apply here for a new card,CARDS,new_card,clinc150_test
+A107,does bank of america give credit cards to people like me,CARDS,new_card,clinc150_test
+A108,what do i do to get a visa card,CARDS,new_card,clinc150_test
+A109,is it possible for me to get a better credit card,CARDS,new_card,clinc150_test
+A110,how do i submit an application for a discover card,CARDS,new_card,clinc150_test
+A111,how do i apply for american express,CARDS,new_card,clinc150_test
+A112,find out if there's a new credit card that suits me,CARDS,new_card,clinc150_test
+A113,how do i apply for a new credit card,CARDS,new_card,clinc150_test
+A114,what's it take to get a mastercard,CARDS,new_card,clinc150_test
+A115,can i apply for a visa card,CARDS,new_card,clinc150_test
+A116,how do i apply for a visa card,CARDS,new_card,clinc150_test
+A117,i wish to apply for a visa card,CARDS,new_card,clinc150_test
+A118,help me apply for a visa card,CARDS,new_card,clinc150_test
+A119,is there a list of good credit cards i can choose from to apply for,CARDS,new_card,clinc150_test
+A120,how can i find a new credit card to apply to,CARDS,new_card,clinc150_test
+A121,i need to tell you about my lost card,FRAUD,report_lost_card,clinc150_test
+A122,"i lost my card, what do i do next",FRAUD,report_lost_card,clinc150_test
+A123,"i have lost my card, what am i supposed to do",FRAUD,report_lost_card,clinc150_test
+A124,where do i report that my card was lost,FRAUD,report_lost_card,clinc150_test
+A125,who do i speak with about my card that was lost,FRAUD,report_lost_card,clinc150_test
+A126,please help me report my lost card,FRAUD,report_lost_card,clinc150_test
+A127,set up a report for a lost card,FRAUD,report_lost_card,clinc150_test
+A128,can you report a lost card for me,FRAUD,report_lost_card,clinc150_test
+A129,i lost my card and need to report it,FRAUD,report_lost_card,clinc150_test
+A130,what is the process for reporting my card as lost,FRAUD,report_lost_card,clinc150_test
+A131,someone used my chase card without my authorization,FRAUD,report_lost_card,clinc150_test
+A132,can you tell me how to report a card lost,FRAUD,report_lost_card,clinc150_test
+A133,please tell me how to go about reporting a lost card,FRAUD,report_lost_card,clinc150_test
+A134,search steps for how to report a card lost,FRAUD,report_lost_card,clinc150_test
+A135,i need to to know how to report a lost card,FRAUD,report_lost_card,clinc150_test
+A136,my bank of america visa platinum was swiped from my belongings,FRAUD,report_lost_card,clinc150_test
+A137,who do i call to report my card as lost,FRAUD,report_lost_card,clinc150_test
+A138,what should i do if i need to report my card lost,FRAUD,report_lost_card,clinc150_test
+A139,my capital one visa was taken without permission,FRAUD,report_lost_card,clinc150_test
+A140,i need to report that someone ran off with my td bank card earlier,FRAUD,report_lost_card,clinc150_test
+A141,what steps do i need to take to report a card lost,FRAUD,report_lost_card,clinc150_test
+A142,i would like to report my american express card stolen,FRAUD,report_lost_card,clinc150_test
+A143,how do i report that i lost my card,FRAUD,report_lost_card,clinc150_test
+A144,how do i report that i actually lost my card,FRAUD,report_lost_card,clinc150_test
+A145,how do i report that i lost the card,FRAUD,report_lost_card,clinc150_test
+A146,how do i report my very lost card,FRAUD,report_lost_card,clinc150_test
+A147,how do i report the card as lost,FRAUD,report_lost_card,clinc150_test
+A148,"lost report card, need new one",FRAUD,report_lost_card,clinc150_test
+A149,my report card was stolen,FRAUD,report_lost_card,clinc150_test
+A150,my report card was lost help!,FRAUD,report_lost_card,clinc150_test
+A151,tell me how to go about reporting a damaged card,CARDS,damaged_card,clinc150_test
+A152,my card is damaged,CARDS,damaged_card,clinc150_test
+A153,i want to report a damaged card,CARDS,damaged_card,clinc150_test
+A154,where should i report a damaged card,CARDS,damaged_card,clinc150_test
+A155,can you find out how to report a damaged card,CARDS,damaged_card,clinc150_test
+A156,my card has become too frayed and torn to use,CARDS,damaged_card,clinc150_test
+A157,what do i do about a card that's too messed up to be properly scanned,CARDS,damaged_card,clinc150_test
+A158,my card became damaged when i dropped it in the parking lot and it got ran over,CARDS,damaged_card,clinc150_test
+A159,i have a damaged card that needs replaced because my son dropped it in a blender,CARDS,damaged_card,clinc150_test
+A160,i sat on my credit card and broke it in half and need it replaced,CARDS,damaged_card,clinc150_test
+A161,my credit card got torn and i need a new one,CARDS,damaged_card,clinc150_test
+A162,what do i do with a damaged credit card,CARDS,damaged_card,clinc150_test
+A163,how do i replace a damaged card,CARDS,damaged_card,clinc150_test
+A164,i have a card that needs replaced because my wine dumped wine on it,CARDS,damaged_card,clinc150_test
+A165,i spilled wine on my credit card and now its all mushy and needs to be replaced,CARDS,damaged_card,clinc150_test
+A166,my dog swallowed my credit card and i need a new one,CARDS,damaged_card,clinc150_test
+A167,i want to report a damaged card that my cat shredded with its claws,CARDS,damaged_card,clinc150_test
+A168,i need to replace a card that my daughter spilled juice on,CARDS,damaged_card,clinc150_test
+A169,i'm unable to use my card because it's been ruined,CARDS,damaged_card,clinc150_test
+A170,i can't use my card because it’s damaged badly,CARDS,damaged_card,clinc150_test
+A171,i cannot use my card cuz it's damaged,CARDS,damaged_card,clinc150_test
+A172,i can't use my card because it’s messed up,CARDS,damaged_card,clinc150_test
+A173,i can't use my card because it’s broken,CARDS,damaged_card,clinc150_test
+A174,i can't use my card because i damaged it,CARDS,damaged_card,clinc150_test
+A175,who should i talk to about the fact that i inadvertently split my card almost in half,CARDS,damaged_card,clinc150_test
+A176,i accidentally deactivated the magnetic stripe on my visa debit card and i need to report it,CARDS,damaged_card,clinc150_test
+A177,can i talk to someone to let them know my card was damaged from being melted on a radiator,CARDS,damaged_card,clinc150_test
+A178,i would like to report a damaged card that was burnt,CARDS,damaged_card,clinc150_test
+A179,i would like to report my card damaged since i accidentally spilled gorilla glue all over it and the numbers are now obscured,CARDS,damaged_card,clinc150_test
+A180,my visa has been damaged,CARDS,damaged_card,clinc150_test
+A181,i'm struggling to remind myself the pin number to my card,CARDS,pin_change,clinc150_test
+A182,i'm having trouble remembering the pin number to my card,CARDS,pin_change,clinc150_test
+A183,the pin number to my card has been forgotten,CARDS,pin_change,clinc150_test
+A184,i don't remember the pin number to my card,CARDS,pin_change,clinc150_test
+A185,i do not recall the pin number to my card,CARDS,pin_change,clinc150_test
+A186,i would like to change the name on my checking account,CARDS,pin_change,clinc150_test
+A187,i would like to change the name on my credit card account,CARDS,pin_change,clinc150_test
+A188,i would like to change the name on my first hawaiian bank account,CARDS,pin_change,clinc150_test
+A189,i would like to change the name on my first bankcard account,CARDS,pin_change,clinc150_test
+A190,i would like to change the name on my capital one account,CARDS,pin_change,clinc150_test
+A191,change the pin on my savings account to 1234,CARDS,pin_change,clinc150_test
+A192,i want to change my savings account pin to 1234,CARDS,pin_change,clinc150_test
+A193,make 1234 a new pin for my savings account,CARDS,pin_change,clinc150_test
+A194,make 1234 the pin on my savings account,CARDS,pin_change,clinc150_test
+A195,can you make 1234 the pin for my savings account,CARDS,pin_change,clinc150_test
+A196,make my pin 1234 for my checking account,CARDS,pin_change,clinc150_test
+A197,go my to checking account and switch my pin to 1234,CARDS,pin_change,clinc150_test
+A198,access my checking account and update my pin to 1234,CARDS,pin_change,clinc150_test
+A199,correct my account pin to 1234 on my checking account,CARDS,pin_change,clinc150_test
+A200,modify my account pin to 1234 on my checking account,CARDS,pin_change,clinc150_test
+A201,tell me the pin number for my checking account,CARDS,pin_change,clinc150_test
+A202,please give me the pin number for my checking account,CARDS,pin_change,clinc150_test
+A203,i need the pin number for my checking account,CARDS,pin_change,clinc150_test
+A204,does my checking account have a pin number,CARDS,pin_change,clinc150_test
+A205,what's the pin number for my checking account,CARDS,pin_change,clinc150_test
+A206,change the code of my savings account to be 1234,CARDS,pin_change,clinc150_test
+A207,alter the pin on my savings account to be 1234,CARDS,pin_change,clinc150_test
+A208,what exactly is my pin,CARDS,pin_change,clinc150_test
+A209,how do i change the account pin number for me,CARDS,pin_change,clinc150_test
+A210,please tell me how do i change the account pin number,CARDS,pin_change,clinc150_test
+A211,why is my bank account locked,ACCOUNT,account_blocked,clinc150_test
+A212,how do i unlock my bank account,ACCOUNT,account_blocked,clinc150_test
+A213,can you unlock my bank account,ACCOUNT,account_blocked,clinc150_test
+A214,how did my bank account get frozen,ACCOUNT,account_blocked,clinc150_test
+A215,can you help me unlock my bank account,ACCOUNT,account_blocked,clinc150_test
+A216,call my bank and ask them why my account is frozen,ACCOUNT,account_blocked,clinc150_test
+A217,check with my bank to see why my account is frozen,ACCOUNT,account_blocked,clinc150_test
+A218,do you know why my bank account is frozen,ACCOUNT,account_blocked,clinc150_test
+A219,why did my bank place a hold on my bank account,ACCOUNT,account_blocked,clinc150_test
+A220,are there any problems with my bank account,ACCOUNT,account_blocked,clinc150_test
+A221,did someone who is unauthorized try to get into my bank account,ACCOUNT,account_blocked,clinc150_test
+A222,how can i unfreeze my bank account,ACCOUNT,account_blocked,clinc150_test
+A223,why is there a stop on my deposit account,ACCOUNT,account_blocked,clinc150_test
+A224,why can't i use my money market account,ACCOUNT,account_blocked,clinc150_test
+A225,why is there a delay on my checking account,ACCOUNT,account_blocked,clinc150_test
+A226,why is my checking account not working,ACCOUNT,account_blocked,clinc150_test
+A227,what could cause a hold on my savings account,ACCOUNT,account_blocked,clinc150_test
+A228,what caused a hold on my us bank account,ACCOUNT,account_blocked,clinc150_test
+A229,can you check and see why us bank put a hold on my account,ACCOUNT,account_blocked,clinc150_test
+A230,why does us bank have a hold on my account,ACCOUNT,account_blocked,clinc150_test
+A231,reasons that us bank would place a hold on my account,ACCOUNT,account_blocked,clinc150_test
+A232,check to see why us bank placed a hold on my account,ACCOUNT,account_blocked,clinc150_test
+A233,"is there a problem with my account, it appears to be blocked",ACCOUNT,account_blocked,clinc150_test
+A234,"what is up with my account, why is it blocked",ACCOUNT,account_blocked,clinc150_test
+A235,there seems to be an issue with my account,ACCOUNT,account_blocked,clinc150_test
+A236,can you help me unblock my account,ACCOUNT,account_blocked,clinc150_test
+A237,"can you check what the problem with my account is, it seems to b e blocked",ACCOUNT,account_blocked,clinc150_test
+A238,is there a reason you put a hold on my chase account,ACCOUNT,account_blocked,clinc150_test
+A239,why can't i access my chase account,ACCOUNT,account_blocked,clinc150_test
+A240,how come my chase account has a hold on it,ACCOUNT,account_blocked,clinc150_test
+A241,will i be charged transaction fees if i use my american card internationally,CHARGES,international_fees,clinc150_test
+A242,will i incur transaction fees if i use my american card internationally,CHARGES,international_fees,clinc150_test
+A243,do i have transaction fees if i use my american card internationally,CHARGES,international_fees,clinc150_test
+A244,could you find out if my bank charges transaction fees on my american card if use internationally,CHARGES,international_fees,clinc150_test
+A245,will the bank charge transaction fees if i use my american card internationally,CHARGES,international_fees,clinc150_test
+A246,do i get charged extra for using my card in portland,CHARGES,international_fees,clinc150_test
+A247,will i get charged for using my credit card in portland,CHARGES,international_fees,clinc150_test
+A248,if i'm in portland can i still use my card without getting charged extra,CHARGES,international_fees,clinc150_test
+A249,is there a fee for using my card in portland,CHARGES,international_fees,clinc150_test
+A250,does using my card in portland charge me extra,CHARGES,international_fees,clinc150_test
+A251,what are the transaction fees associated with my discover card if i am in rome,CHARGES,international_fees,clinc150_test
+A252,how many transaction fees are there when i use my discover card in rome,CHARGES,international_fees,clinc150_test
+A253,are there transaction fees for discover cards used in rome,CHARGES,international_fees,clinc150_test
+A254,will using a discover card in rome cause transaction fees,CHARGES,international_fees,clinc150_test
+A255,do i have transaction fees when i use my discover card in rome,CHARGES,international_fees,clinc150_test
+A256,are there transaction fees using my discover if i'm in cuba,CHARGES,international_fees,clinc150_test
+A257,when i go to cuba will there be a transaction fee for using my discover card,CHARGES,international_fees,clinc150_test
+A258,is there a fee to use my card in france,CHARGES,international_fees,clinc150_test
+A259,will i be charged a transaction fee on my discover card in cuba,CHARGES,international_fees,clinc150_test
+A260,is there a charge to use my card in france,CHARGES,international_fees,clinc150_test
+A261,if i use my discover card in cuba are there transaction fees,CHARGES,international_fees,clinc150_test
+A262,are there transaction fees in cuba for using my discover card,CHARGES,international_fees,clinc150_test
+A263,so i get charged if i use my card in france,CHARGES,international_fees,clinc150_test
+A264,is there an international charge for using my card in france,CHARGES,international_fees,clinc150_test
+A265,is there a fee if i use my card in france,CHARGES,international_fees,clinc150_test
+A266,is there a charge to use my card in croatia,CHARGES,international_fees,clinc150_test
+A267,"in x, will i be charged to use my card",CHARGES,international_fees,clinc150_test
+A268,"in x, what is the charge if i use my card",CHARGES,international_fees,clinc150_test
+A269,"if i use my card in x, will there be a charge",CHARGES,international_fees,clinc150_test
+A270,will it cost me anything to use my card in turin,CHARGES,international_fees,clinc150_test
+A271,i want to report fraudulent activity on my navy federal card,FRAUD,report_fraud,clinc150_test
+A272,i would like to report fraudulent activity on my chase card,FRAUD,report_fraud,clinc150_test
+A273,i need to report fraudulent activity on my usaa card,FRAUD,report_fraud,clinc150_test
+A274,i have to report fraudulent activity on my bank of the west card,FRAUD,report_fraud,clinc150_test
+A275,i have to report fraudulent activity the bank of america card,FRAUD,report_fraud,clinc150_test
+A276,i seem to have a purchase that i didn't make from olive garden on my account,FRAUD,report_fraud,clinc150_test
+A277,my online bill has some items that i didn't purchase from penneys,FRAUD,report_fraud,clinc150_test
+A278,my account shows a transaction that i didn't make from foot locker,FRAUD,report_fraud,clinc150_test
+A279,my bill shows a purchase from payless shoes but i didn't buy anything,FRAUD,report_fraud,clinc150_test
+A280,i have some charges on my account from old navy that aren't mine,FRAUD,report_fraud,clinc150_test
+A281,this charge is bs,FRAUD,report_fraud,clinc150_test
+A282,i have a bogus transaction from amazon on my account,FRAUD,report_fraud,clinc150_test
+A283,i have a fraudulent buy from dave's video on my account,FRAUD,report_fraud,clinc150_test
+A284,i have a crap transaction from guitar center on my account,FRAUD,report_fraud,clinc150_test
+A285,i think this transaction is bogus,FRAUD,report_fraud,clinc150_test
+A286,i don't remember buying this,FRAUD,report_fraud,clinc150_test
+A287,i have a bs transaction from ebay on my account,FRAUD,report_fraud,clinc150_test
+A288,i've got a fraudulent purchase from kayak on my account,FRAUD,report_fraud,clinc150_test
+A289,do i have a fraudulent transaction on my account,FRAUD,report_fraud,clinc150_test
+A290,i'm pretty sure i have a fraudulent transaction on my account,FRAUD,report_fraud,clinc150_test
+A291,there's a false charge on my account from mcdonald's,FRAUD,report_fraud,clinc150_test
+A292,i think there's a fraudulent charge from mcdonald's on my account,FRAUD,report_fraud,clinc150_test
+A293,i think someone jacked my bank account,FRAUD,report_fraud,clinc150_test
+A294,i saw suspicious activity on my bank account,FRAUD,report_fraud,clinc150_test
+A295,someone else used my account to buy stuff from mcdonald's,FRAUD,report_fraud,clinc150_test
+A296,there's a messed up transaction on my account from mcdonald's,FRAUD,report_fraud,clinc150_test
+A297,i saw a fraudulent transaction,FRAUD,report_fraud,clinc150_test
+A298,i have a false charge on my account from mcdonald's,FRAUD,report_fraud,clinc150_test
+A299,who do i contact to report fraud on my visa,FRAUD,report_fraud,clinc150_test
+A300,there has been unauthorized use of my visa,FRAUD,report_fraud,clinc150_test
+A301,"i want to bring my card on the texas trip in june, will it be expired by then",CARDS,expiration_date,clinc150_test
+A302,"what's the month, year, and day that my card expires",CARDS,expiration_date,clinc150_test
+A303,"does my card ending in 1234, or any of my cards, expire soon",CARDS,expiration_date,clinc150_test
+A304,"does my card have an expiration date and if so, what is it",CARDS,expiration_date,clinc150_test
+A305,"when does my card expire, the one ending in 1234",CARDS,expiration_date,clinc150_test
+A306,give me my credit card expiration date,CARDS,expiration_date,clinc150_test
+A307,what is the expiration month and year on my credit car,CARDS,expiration_date,clinc150_test
+A308,when is the date of expiration for my first bank card,CARDS,expiration_date,clinc150_test
+A309,what is the expiration month of my card,CARDS,expiration_date,clinc150_test
+A310,what is the expiration date of my credit card,CARDS,expiration_date,clinc150_test
+A311,let me know when my credit card expire,CARDS,expiration_date,clinc150_test
+A312,when will my citi card expire,CARDS,expiration_date,clinc150_test
+A313,when is my credit card expire,CARDS,expiration_date,clinc150_test
+A314,when is the expiration month for my card,CARDS,expiration_date,clinc150_test
+A315,when is the expiration date of my credit card,CARDS,expiration_date,clinc150_test
+A316,what is the expiration date on my chase card,CARDS,expiration_date,clinc150_test
+A317,when is the expiration date for me discover,CARDS,expiration_date,clinc150_test
+A318,when it my citi card expired,CARDS,expiration_date,clinc150_test
+A319,when is my card expired,CARDS,expiration_date,clinc150_test
+A320,tell me the expiration date on my credit card,CARDS,expiration_date,clinc150_test
+A321,what month is my card expired in,CARDS,expiration_date,clinc150_test
+A322,how soon does my credit card expire,CARDS,expiration_date,clinc150_test
+A323,when will my new credit card arrive,CARDS,expiration_date,clinc150_test
+A324,what month does my credit card expire,CARDS,expiration_date,clinc150_test
+A325,what is the date when my visa card will expire,CARDS,expiration_date,clinc150_test
+A326,can you tell me what the date of expiry for my visa card is,CARDS,expiration_date,clinc150_test
+A327,tell me the expiration date for my visa card,CARDS,expiration_date,clinc150_test
+A328,show me the expiration date for my visa card,CARDS,expiration_date,clinc150_test
+A329,where should i look for my credit card expiration day,CARDS,expiration_date,clinc150_test
+A330,when will my credit card no longer be good,CARDS,expiration_date,clinc150_test
+A331,my card got declined; why,CARDS,card_declined,clinc150_test
+A332,can you help me understand why my card got declined,CARDS,card_declined,clinc150_test
+A333,why was my card not accepted,CARDS,card_declined,clinc150_test
+A334,can you tell me why my card got declined,CARDS,card_declined,clinc150_test
+A335,i was at publix trying to buy some food but my card wouldnt work,CARDS,card_declined,clinc150_test
+A336,who do i need to contact to find out why my card got declined,CARDS,card_declined,clinc150_test
+A337,i need to know why my card got declined,CARDS,card_declined,clinc150_test
+A338,"how do i fix my card, it was declined",CARDS,card_declined,clinc150_test
+A339,why did my card get declined at public when i was trying to buy food,CARDS,card_declined,clinc150_test
+A340,i was trying to buy food at publix but my card got declined,CARDS,card_declined,clinc150_test
+A341,i was trying to use my card to get food at publix but it got declined,CARDS,card_declined,clinc150_test
+A342,how can i fix my card being declined,CARDS,card_declined,clinc150_test
+A343,"i was trying to get food at publix, why was my card declined",CARDS,card_declined,clinc150_test
+A344,do you know why my card got declined,CARDS,card_declined,clinc150_test
+A345,why my card stop working,CARDS,card_declined,clinc150_test
+A346,my card declined,CARDS,card_declined,clinc150_test
+A347,i was in australia trying to buy chips and my cards got declined,CARDS,card_declined,clinc150_test
+A348,i was in thailand trying to buy candies and my card got declined,CARDS,card_declined,clinc150_test
+A349,why was my card got declined when i am trying to pay for dinner when i am in vietnam,CARDS,card_declined,clinc150_test
+A350,i could not buy food using my card when i was in vietnam,CARDS,card_declined,clinc150_test
+A351,i was in thailand and i could not use my card to buy snacks,CARDS,card_declined,clinc150_test
+A352,can you explain why i couldn't use my card at target,CARDS,card_declined,clinc150_test
+A353,why was my card not working at target,CARDS,card_declined,clinc150_test
+A354,my credit card was turned down at target and i'd like to know why,CARDS,card_declined,clinc150_test
+A355,how come i got declined,CARDS,card_declined,clinc150_test
+A356,why can't i use my credit card,CARDS,card_declined,clinc150_test
+A357,why won't you let me pay with my credit card,CARDS,card_declined,clinc150_test
+A358,why did i get rejected on my card,CARDS,card_declined,clinc150_test
+A359,how come my credit card isn't working,CARDS,card_declined,clinc150_test
+A360,why didn't my card work,CARDS,card_declined,clinc150_test
