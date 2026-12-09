@@ -1,0 +1,17 @@
+{
+  "seed": 42,
+  "vectorizer": {
+    "ngram_range": [1, 2],
+    "max_features": 50000,
+    "sublinear_tf": true
+  },
+  "logistic_regression": {
+    "C": 1.0,
+    "max_iter": 2000
+  },
+  "baseline": {
+    "variant": "queue_sum",
+    "threshold": 0.0,
+    "fraud_floor": 0.0
+  }
+}
